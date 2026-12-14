@@ -1,3 +1,54 @@
+# 🎯 STRIKE OPS - Tactical FPS
+
+Game FPS 3D berbasis browser dalam **satu file HTML**, dibuat dengan Three.js. Bisa dimainkan di HP (kontrol sentuh) maupun desktop (keyboard + mouse), tanpa install apa pun.
+
+## ✨ Fitur
+
+- **Wave survival**: musuh datang bergelombang dan makin banyak serta makin cepat tiap wave
+- **Musuh mudah terlihat**: rompi oranye, penanda merah melayang, health bar, dan radar di pojok layar
+- **AI musuh**: mengejar pemain, menyusuri penghalang, strafing, dan hanya menembak kalau ada garis pandang
+- **Peluru terhalang** tembok, gedung, dan peti. Ada headshot, recoil, reload, stamina, sprint, jongkok, dan lompat
+- **Efek visual**: peta malam hari dengan lampu, jendela gedung menyala, partikel, tracer, dan muzzle flash
+- **Audio prosedural**: semua suara dibuat lewat WebAudio, tanpa file audio eksternal
+
+## 📱 Optimasi untuk HP
+
+- Mode grafis ringan otomatis aktif di perangkat sentuh (tanpa bayangan, material lebih murah, lampu palsu berbasis sprite)
+- Resolusi dinamis: turun otomatis saat FPS rendah, naik lagi saat lega
+- Object pooling untuk partikel dan tracer (minim lag akibat garbage collection)
+- Kontrol multitouch: joystick melayang, geser layar kanan untuk membidik, dan tahan **FIRE** sambil geser untuk membidik
+- Mendukung layar dengan notch (safe-area) dan memberi petunjuk untuk memutar ke landscape
+
+## 🎮 Kontrol
+
+| | Desktop | HP |
+|---|---|---|
+| Bergerak | `W A S D` | Joystick kiri |
+| Membidik | Mouse | Geser layar kanan |
+| Tembak | Klik kiri | Tombol **FIRE** |
+| Reload | `R` | Tombol **RELOAD** |
+| Sprint | `Shift` | Tombol **SPRINT** |
+| Lompat | `Spasi` | Tombol **LOMPAT** |
+| Jongkok | `C` | Tombol **JONGKOK** |
+
+## 🚀 Cara Menjalankan
+
+1. Buka `fps-game.html` langsung di browser (butuh koneksi internet untuk memuat Three.js dari CDN), **atau**
+2. Aktifkan **GitHub Pages** di repo ini, lalu buka URL-nya dari HP.
+
+Opsional: tambahkan `?q=low` atau `?q=high` di URL untuk memaksa mode grafis ringan atau tinggi.
+
+## 🛠️ Teknologi
+
+- [Three.js](https://threejs.org/) r128
+- HTML5 Canvas, WebGL, WebAudio, dan Pointer Events
+- Vanilla JavaScript, tanpa build tool maupun dependensi lain
+
+## 📝 Catatan
+
+Game ini masih dalam pengembangan. Masukan dan pull request sangat diterima.
+
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
